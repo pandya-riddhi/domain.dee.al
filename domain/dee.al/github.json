@@ -55,6 +55,12 @@
     "koneksi": "CNAME",
     "hostku": "chirag-adhvaryu",
     "target": "chirag-adhvaryu.github.io"
+},
+    
+{
+"koneksi": "CNAME",
+"hostku": "centralmacatuba", 
+"target": "centralmacatuba.eu.org"
 }
     
 ]
