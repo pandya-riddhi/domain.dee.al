@@ -99,7 +99,12 @@
  "koneksi" : "NS",
  "hostku" : "shroud",
  "target": "ns2.vercel-dns.com"
-    }
-
+  },
+  
+{
+"koneksi": "NS",
+"hostku": "centralmacatuba", // fill in the domain name you want
+"target": "dns.centralmacatuba.eu.org" // fill with destination target NS
+}
 ]
   
