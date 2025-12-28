@@ -103,8 +103,8 @@
   
 {
 "koneksi": "NS",
-"hostku": "centralmacatuba", // fill in the domain name you want
-"target": "dns.centralmacatuba.eu.org" // fill with destination target NS
+"hostku": "centralmacatuba",
+"target": "dns.centralmacatuba.eu.org" 
 }
 ]
   
